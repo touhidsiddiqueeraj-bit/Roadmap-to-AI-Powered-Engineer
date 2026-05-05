@@ -4,6 +4,8 @@ A gamified, self-paced 60-day learning roadmap to become an AI-powered web engin
 
 ![Progress](https://img.shields.io/badge/progress-0%2F60-orange) ![Tests](https://img.shields.io/badge/tests-12%20sets-blue) ![License-MIT](https://img.shields.io/badge/license-MIT-green)
 
+Live art https://touhidsiddiqueeraj-bit.github.io/Roadmap-to-AI-Powered-Engineer/
+
 ## What This App Teaches
 
 Build production-ready AI-powered web applications from scratch. Learn the full stack:
